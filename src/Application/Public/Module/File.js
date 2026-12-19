@@ -2371,7 +2371,8 @@ file.delete = (element) => {
             response?.class &&
             in_array(
                 response?.class, [
-                    'Package\\Raxon\\Filesystem\\Exception\\RecycleBinException'
+                    'Package\\Raxon\\Filesystem\\Exception\\RecycleBinException',
+                    'Raxon\\Exception\\DirectoryCreateException'
                 ],
                 true
             )

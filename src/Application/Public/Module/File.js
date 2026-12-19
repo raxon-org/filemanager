@@ -2366,6 +2366,7 @@ file.delete = (element) => {
     }
     header("Authorization", 'Bearer ' + token);
     request(route.delete, node, (url, response) => {
+        console.log(response);
         if(
             response?.class &&
             in_array(

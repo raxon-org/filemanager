@@ -2371,6 +2371,17 @@ file.delete = (element) => {
             response?.class &&
             in_array(
                 response?.class, [
+                    'Package\\Raxon\\Filesystem\\Exception\\RecycleBinException'
+                ],
+                true
+            )
+        ){
+            alert('found');
+        }
+        if(
+            response?.class &&
+            in_array(
+                response?.class, [
                     'Package\\Raxon\\Account\\Exception\\TokenExpiredException',
                     'Package\\Raxon\\Account\\Exception\\AuthorizationException',
                 ],

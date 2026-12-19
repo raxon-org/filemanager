@@ -2376,7 +2376,7 @@ file.delete = (element) => {
                 true
             )
         ){
-            alert('found');
+            priya.debug(response);
         }
         if(
             response?.class &&
